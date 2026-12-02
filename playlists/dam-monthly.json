@@ -1,7 +1,7 @@
 {
-  "name": "DAM 月間TOP50（11月更新）",
+  "name": "DAM 月間TOP50（12月更新）",
   "source": "https://www.clubdam.com/ranking/#ranking-monthly",
-  "updated": "2026-11-01",
+  "updated": "2026-12-01",
   "songs": [
     {
       "rank": 1,
@@ -25,16 +25,26 @@
     },
     {
       "rank": 3,
-      "title": "マリーゴールド",
-      "artist": "あいみょん",
-      "damRequestNo": "5171-36",
-      "videoId": "0xSiBpUdW4E",
-      "videoTitle": "あいみょん - マリーゴールド【OFFICIAL MUSIC VIDEO】",
-      "channel": "あいみょん",
+      "title": "しわあわせ",
+      "artist": "Vaundy",
+      "damRequestNo": "5351-39",
+      "videoId": "JwmGruvGt_I",
+      "videoTitle": "しわあわせ / Vaundy ： MUSIC VIDEO",
+      "channel": "Vaundy",
       "status": "OK"
     },
     {
       "rank": 4,
+      "title": "クリスマスソング",
+      "artist": "back number",
+      "damRequestNo": "5859-20",
+      "videoId": "7zBeQezaz4U",
+      "videoTitle": "back number - クリスマスソング (full)",
+      "channel": "BackNumberVEVO",
+      "status": "OK"
+    },
+    {
+      "rank": 5,
       "title": "残酷な天使のテーゼ",
       "artist": "高橋洋子",
       "damRequestNo": "1896-04",
@@ -44,17 +54,17 @@
       "status": "OK"
     },
     {
-      "rank": 5,
-      "title": "さよならエレジー",
-      "artist": "菅田将暉",
-      "damRequestNo": "6052-97",
-      "videoId": "Xn7OuhLL16Y",
-      "videoTitle": "菅田将暉 - さよならエレジー",
-      "channel": "菅田将暉",
+      "rank": 6,
+      "title": "マリーゴールド",
+      "artist": "あいみょん",
+      "damRequestNo": "5171-36",
+      "videoId": "0xSiBpUdW4E",
+      "videoTitle": "あいみょん - マリーゴールド【OFFICIAL MUSIC VIDEO】",
+      "channel": "あいみょん",
       "status": "OK"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "水平線",
       "artist": "back number",
       "damRequestNo": "5862-13",
@@ -64,23 +74,13 @@
       "status": "OK"
     },
     {
-      "rank": 7,
-      "title": "サウダージ",
-      "artist": "ポルノグラフィティ",
-      "damRequestNo": "6167-17",
-      "videoId": "lzsB4eKPdJI",
-      "videoTitle": "ポルノグラフィティ『サウダージ』MUSIC VIDEO",
-      "channel": "ポルノグラフィティ Official YouTube Channel",
-      "status": "OK"
-    },
-    {
       "rank": 8,
-      "title": "ダーリン",
-      "artist": "Mrs. GREEN APPLE",
-      "damRequestNo": "1447-17",
-      "videoId": "L262NKlSl4s",
-      "videoTitle": "Mrs. GREEN APPLE「ダーリン」Official Music Video",
-      "channel": "Mrs. GREEN APPLE",
+      "title": "さよならエレジー",
+      "artist": "菅田将暉",
+      "damRequestNo": "6052-97",
+      "videoId": "Xn7OuhLL16Y",
+      "videoTitle": "菅田将暉 - さよならエレジー",
+      "channel": "菅田将暉",
       "status": "OK"
     },
     {
@@ -95,6 +95,26 @@
     },
     {
       "rank": 10,
+      "title": "ダーリン",
+      "artist": "Mrs. GREEN APPLE",
+      "damRequestNo": "1447-17",
+      "videoId": "L262NKlSl4s",
+      "videoTitle": "Mrs. GREEN APPLE「ダーリン」Official Music Video",
+      "channel": "Mrs. GREEN APPLE",
+      "status": "OK"
+    },
+    {
+      "rank": 11,
+      "title": "サウダージ",
+      "artist": "ポルノグラフィティ",
+      "damRequestNo": "6167-17",
+      "videoId": "lzsB4eKPdJI",
+      "videoTitle": "ポルノグラフィティ『サウダージ』MUSIC VIDEO",
+      "channel": "ポルノグラフィティ Official YouTube Channel",
+      "status": "OK"
+    },
+    {
+      "rank": 12,
       "title": "ドライフラワー",
       "artist": "優里",
       "damRequestNo": "6844-05",
@@ -104,33 +124,13 @@
       "status": "OK"
     },
     {
-      "rank": 11,
-      "title": "高嶺の花子さん",
-      "artist": "back number",
-      "damRequestNo": "5860-81",
-      "videoId": "SII-S-zCg-c",
-      "videoTitle": "back number - 高嶺の花子さん (full)",
-      "channel": "BackNumberVEVO",
-      "status": "OK"
-    },
-    {
-      "rank": 12,
-      "title": "チェリー",
-      "artist": "スピッツ",
-      "damRequestNo": "3171-14",
-      "videoId": "Eze6-eHmtJg",
-      "videoTitle": "スピッツ / チェリー",
-      "channel": "spitzclips",
-      "status": "OK"
-    },
-    {
       "rank": 13,
-      "title": "小さな恋のうた",
-      "artist": "MONGOL800",
-      "damRequestNo": "6878-04",
-      "videoId": "JoJ6lnF07U4",
-      "videoTitle": "小さな恋のうた",
-      "channel": "MONGOL800 - Topic",
+      "title": "伯方の塩",
+      "artist": "塩谷信廣",
+      "damRequestNo": "1474-63",
+      "videoId": "RC9Xu6QMTZ8",
+      "videoTitle": "【伯方塩業㈱公式】伯方の塩 サウンドロゴ",
+      "channel": "伯方塩業株式会社",
       "status": "OK"
     },
     {
@@ -145,126 +145,16 @@
     },
     {
       "rank": 15,
-      "title": "点描の唄(feat.井上苑子)",
-      "artist": "Mrs. GREEN APPLE",
-      "damRequestNo": "6197-71",
-      "videoId": "sL-yJIyuEaM",
-      "videoTitle": "Tenbyouno Uta",
-      "channel": "Mrs. GREEN APPLE - Topic",
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "damRequestNo": "5860-81",
+      "videoId": "SII-S-zCg-c",
+      "videoTitle": "back number - 高嶺の花子さん (full)",
+      "channel": "BackNumberVEVO",
       "status": "OK"
     },
     {
       "rank": 16,
-      "title": "恋人ごっこ",
-      "artist": "マカロニえんぴつ",
-      "damRequestNo": "5267-93",
-      "videoId": "323j5BRFi7s",
-      "videoTitle": "マカロニえんぴつ「恋人ごっこ」MV",
-      "channel": "murffin discs",
-      "status": "OK"
-    },
-    {
-      "rank": 17,
-      "title": "伯方の塩",
-      "artist": "塩谷信廣",
-      "damRequestNo": "1474-63",
-      "videoId": "RC9Xu6QMTZ8",
-      "videoTitle": "【伯方塩業㈱公式】伯方の塩 サウンドロゴ",
-      "channel": "伯方塩業株式会社",
-      "status": "OK"
-    },
-    {
-      "rank": 18,
-      "title": "ひまわりの約束",
-      "artist": "秦 基博",
-      "damRequestNo": "5617-21",
-      "videoId": "rKsQ-3N-Bks",
-      "videoTitle": "秦 基博 - 「ひまわりの約束」 Music Video",
-      "channel": "hatamotohiroVEVO",
-      "status": "OK"
-    },
-    {
-      "rank": 19,
-      "title": "カブトムシ",
-      "artist": "aiko",
-      "damRequestNo": "5772-05",
-      "videoId": "wp2U40KI63A",
-      "videoTitle": "aiko- 『カブトムシ』music video",
-      "channel": "aikoOfficial",
-      "status": "OK"
-    },
-    {
-      "rank": 20,
-      "title": "愛のかたまり",
-      "artist": "KinKi Kids",
-      "damRequestNo": "5286-71",
-      "videoId": "58tpRlaJPTw",
-      "videoTitle": "愛のかたまり",
-      "channel": "KinKi Kids - Topic",
-      "status": "OK"
-    },
-    {
-      "rank": 21,
-      "title": "Story",
-      "artist": "AI",
-      "damRequestNo": "6953-17",
-      "videoId": "B2fPYlGKdXM",
-      "videoTitle": "AI - Story",
-      "channel": "AIVEVO",
-      "status": "OK"
-    },
-    {
-      "rank": 22,
-      "title": "最後の雨",
-      "artist": "中西保志",
-      "damRequestNo": "2453-01",
-      "videoId": "tenaYCLIuOc",
-      "videoTitle": "最後の雨",
-      "channel": "Yasushi Nakanishi - Topic",
-      "status": "OK"
-    },
-    {
-      "rank": 23,
-      "title": "ハナミズキ",
-      "artist": "一青 窈",
-      "damRequestNo": "4368-24",
-      "videoId": "Lv9pOboKtjg",
-      "videoTitle": "一青窈 / ハナミズキ",
-      "channel": "一青窈",
-      "status": "OK"
-    },
-    {
-      "rank": 24,
-      "title": "ライラック",
-      "artist": "Mrs. GREEN APPLE",
-      "damRequestNo": "1447-11",
-      "videoId": "QjrkrVmC-8M",
-      "videoTitle": "Mrs. GREEN APPLE「ライラック」Official Music Video",
-      "channel": "Mrs. GREEN APPLE",
-      "status": "OK"
-    },
-    {
-      "rank": 25,
-      "title": "とくべチュ、して",
-      "artist": "=LOVE",
-      "damRequestNo": "1059-41",
-      "videoId": "F3P8vcZkIh4",
-      "videoTitle": "＝LOVE（イコールラブ）/ 18th Single『とくべチュ、して』【MV full】",
-      "channel": "＝LOVE（イコールラブ）公式チャンネル",
-      "status": "OK"
-    },
-    {
-      "rank": 26,
-      "title": "366日",
-      "artist": "HY",
-      "damRequestNo": "3284-57",
-      "videoId": "glsH4Mgxz-g",
-      "videoTitle": "HY - 366日 (Official Music Video)",
-      "channel": "TV ASAHI MUSIC",
-      "status": "OK"
-    },
-    {
-      "rank": 27,
       "title": "Yes! 東京",
       "artist": "EBiDAN (恵比寿学園男子部)",
       "damRequestNo": "1521-94",
@@ -274,27 +164,97 @@
       "status": "OK"
     },
     {
-      "rank": 28,
-      "title": "キセキ",
-      "artist": "GReeeeN",
-      "damRequestNo": "7401-20",
-      "videoId": "DwTinTO0o9I",
-      "videoTitle": "GReeeeN - キセキ",
-      "channel": "GReeeeNVEVO",
+      "rank": 17,
+      "title": "チェリー",
+      "artist": "スピッツ",
+      "damRequestNo": "3171-14",
+      "videoId": "Eze6-eHmtJg",
+      "videoTitle": "スピッツ / チェリー",
+      "channel": "spitzclips",
       "status": "OK"
     },
     {
-      "rank": 29,
-      "title": "丸の内サディスティック",
-      "artist": "椎名林檎",
-      "damRequestNo": "5833-09",
-      "videoId": "4tlUwgtgdZA",
-      "videoTitle": "Marunouchi Sadistic",
-      "channel": "Sheena Ringo - Topic",
+      "rank": 18,
+      "title": "小さな恋のうた",
+      "artist": "MONGOL800",
+      "damRequestNo": "6878-04",
+      "videoId": "JoJ6lnF07U4",
+      "videoTitle": "小さな恋のうた",
+      "channel": "MONGOL800 - Topic",
       "status": "OK"
     },
     {
-      "rank": 30,
+      "rank": 19,
+      "title": "愛のかたまり",
+      "artist": "KinKi Kids",
+      "damRequestNo": "5286-71",
+      "videoId": "58tpRlaJPTw",
+      "videoTitle": "愛のかたまり",
+      "channel": "KinKi Kids - Topic",
+      "status": "OK"
+    },
+    {
+      "rank": 20,
+      "title": "点描の唄(feat.井上苑子)",
+      "artist": "Mrs. GREEN APPLE",
+      "damRequestNo": "6197-71",
+      "videoId": "sL-yJIyuEaM",
+      "videoTitle": "Tenbyouno Uta",
+      "channel": "Mrs. GREEN APPLE - Topic",
+      "status": "OK"
+    },
+    {
+      "rank": 21,
+      "title": "ひまわりの約束",
+      "artist": "秦 基博",
+      "damRequestNo": "5617-21",
+      "videoId": "rKsQ-3N-Bks",
+      "videoTitle": "秦 基博 - 「ひまわりの約束」 Music Video",
+      "channel": "hatamotohiroVEVO",
+      "status": "OK"
+    },
+    {
+      "rank": 22,
+      "title": "Story",
+      "artist": "AI",
+      "damRequestNo": "6953-17",
+      "videoId": "B2fPYlGKdXM",
+      "videoTitle": "AI - Story",
+      "channel": "AIVEVO",
+      "status": "OK"
+    },
+    {
+      "rank": 23,
+      "title": "恋人ごっこ",
+      "artist": "マカロニえんぴつ",
+      "damRequestNo": "5267-93",
+      "videoId": "323j5BRFi7s",
+      "videoTitle": "マカロニえんぴつ「恋人ごっこ」MV",
+      "channel": "murffin discs",
+      "status": "OK"
+    },
+    {
+      "rank": 24,
+      "title": "カブトムシ",
+      "artist": "aiko",
+      "damRequestNo": "5772-05",
+      "videoId": "wp2U40KI63A",
+      "videoTitle": "aiko- 『カブトムシ』music video",
+      "channel": "aikoOfficial",
+      "status": "OK"
+    },
+    {
+      "rank": 25,
+      "title": "最後の雨",
+      "artist": "中西保志",
+      "damRequestNo": "2453-01",
+      "videoId": "tenaYCLIuOc",
+      "videoTitle": "最後の雨",
+      "channel": "Yasushi Nakanishi - Topic",
+      "status": "OK"
+    },
+    {
+      "rank": 26,
       "title": "ブルーアンバー",
       "artist": "back number",
       "damRequestNo": "1060-83",
@@ -304,33 +264,73 @@
       "status": "OK"
     },
     {
+      "rank": 27,
+      "title": "とくべチュ、して",
+      "artist": "=LOVE",
+      "damRequestNo": "1059-41",
+      "videoId": "F3P8vcZkIh4",
+      "videoTitle": "＝LOVE（イコールラブ）/ 18th Single『とくべチュ、して』【MV full】",
+      "channel": "＝LOVE（イコールラブ）公式チャンネル",
+      "status": "OK"
+    },
+    {
+      "rank": 28,
+      "title": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "damRequestNo": "1447-11",
+      "videoId": "QjrkrVmC-8M",
+      "videoTitle": "Mrs. GREEN APPLE「ライラック」Official Music Video",
+      "channel": "Mrs. GREEN APPLE",
+      "status": "OK"
+    },
+    {
+      "rank": 29,
+      "title": "ハナミズキ",
+      "artist": "一青 窈",
+      "damRequestNo": "4368-24",
+      "videoId": "Lv9pOboKtjg",
+      "videoTitle": "一青窈 / ハナミズキ",
+      "channel": "一青窈",
+      "status": "OK"
+    },
+    {
+      "rank": 30,
+      "title": "白い恋人達",
+      "artist": "桑田佳祐",
+      "damRequestNo": "1829-21",
+      "videoId": "pvqvBAA-0AE",
+      "videoTitle": "桑田佳祐 – 白い恋人達（Full ver.）",
+      "channel": "桑田佳祐",
+      "status": "OK"
+    },
+    {
       "rank": 31,
-      "title": "花束",
-      "artist": "back number",
-      "damRequestNo": "5870-11",
-      "videoId": "meZPD28Y7xE",
-      "videoTitle": "back number - 花束 (full)",
-      "channel": "BackNumberVEVO",
+      "title": "366日",
+      "artist": "HY",
+      "damRequestNo": "3284-57",
+      "videoId": "glsH4Mgxz-g",
+      "videoTitle": "HY - 366日 (Official Music Video)",
+      "channel": "TV ASAHI MUSIC",
       "status": "OK"
     },
     {
       "rank": 32,
+      "title": "丸の内サディスティック",
+      "artist": "椎名林檎",
+      "damRequestNo": "5833-09",
+      "videoId": "4tlUwgtgdZA",
+      "videoTitle": "Marunouchi Sadistic",
+      "channel": "Sheena Ringo - Topic",
+      "status": "OK"
+    },
+    {
+      "rank": 33,
       "title": "糸",
       "artist": "中島みゆき",
       "damRequestNo": "2463-35",
       "videoId": "78UwqbJnI18",
       "videoTitle": "糸",
       "channel": "Miyuki Nakajima - Topic",
-      "status": "OK"
-    },
-    {
-      "rank": 33,
-      "title": "爆裂愛してる",
-      "artist": "M!LK",
-      "damRequestNo": "1405-25",
-      "videoId": "tpFDnOnOdSQ",
-      "videoTitle": "M!LK - 爆裂愛してる (Official Music Video)",
-      "channel": "M!LK",
       "status": "OK"
     },
     {
@@ -345,6 +345,16 @@
     },
     {
       "rank": 35,
+      "title": "キセキ",
+      "artist": "GReeeeN",
+      "damRequestNo": "7401-20",
+      "videoId": "DwTinTO0o9I",
+      "videoTitle": "GReeeeN - キセキ",
+      "channel": "GReeeeNVEVO",
+      "status": "OK"
+    },
+    {
+      "rank": 36,
       "title": "アイノカタチ feat.HIDE(GReeeeN)",
       "artist": "MISIA",
       "damRequestNo": "6578-82",
@@ -354,7 +364,27 @@
       "status": "OK"
     },
     {
-      "rank": 36,
+      "rank": 37,
+      "title": "花束",
+      "artist": "back number",
+      "damRequestNo": "5870-11",
+      "videoId": "meZPD28Y7xE",
+      "videoTitle": "back number - 花束 (full)",
+      "channel": "BackNumberVEVO",
+      "status": "OK"
+    },
+    {
+      "rank": 38,
+      "title": "Lemon",
+      "artist": "米津玄師",
+      "damRequestNo": "3246-51",
+      "videoId": "SX_ViT4Ra7k",
+      "videoTitle": "米津玄師  Kenshi Yonezu  - Lemon",
+      "channel": "Kenshi Yonezu  米津玄師",
+      "status": "OK"
+    },
+    {
+      "rank": 39,
       "title": "愛をこめて花束を",
       "artist": "Superfly",
       "damRequestNo": "4190-04",
@@ -364,17 +394,17 @@
       "status": "OK"
     },
     {
-      "rank": 37,
-      "title": "しわあわせ",
-      "artist": "Vaundy",
-      "damRequestNo": "5351-39",
-      "videoId": "JwmGruvGt_I",
-      "videoTitle": "しわあわせ / Vaundy ： MUSIC VIDEO",
-      "channel": "Vaundy",
+      "rank": 40,
+      "title": "ヒロイン",
+      "artist": "back number",
+      "damRequestNo": "5860-98",
+      "videoId": "VPZK72W4Xxw",
+      "videoTitle": "back number - ヒロイン (full)",
+      "channel": "BackNumberVEVO",
       "status": "OK"
     },
     {
-      "rank": 38,
+      "rank": 41,
       "title": "島人ぬ宝",
       "artist": "BEGIN",
       "damRequestNo": "1036-13",
@@ -384,43 +414,13 @@
       "status": "OK"
     },
     {
-      "rank": 39,
-      "title": "アゲハ蝶",
-      "artist": "ポルノグラフィティ",
-      "damRequestNo": "6167-36",
-      "videoId": "swxob0SJyHg",
-      "videoTitle": "アゲハ蝶",
-      "channel": "Porno Graffitti - Topic",
-      "status": "OK"
-    },
-    {
-      "rank": 40,
-      "title": "歌うたいのバラッド",
-      "artist": "斉藤和義",
-      "damRequestNo": "3010-13",
-      "videoId": "UMHIDWiFl6E",
-      "videoTitle": "歌うたいのバラッド",
-      "channel": "Kazuyoshi Saito - Topic",
-      "status": "OK"
-    },
-    {
-      "rank": 41,
-      "title": "IRIS OUT",
-      "artist": "米津玄師",
-      "damRequestNo": "1208-61",
-      "videoId": "LmZD-TU96q4",
-      "videoTitle": "米津玄師  Kenshi Yonezu - IRIS OUT",
-      "channel": "Kenshi Yonezu  米津玄師",
-      "status": "OK"
-    },
-    {
       "rank": 42,
-      "title": "ケセラセラ",
-      "artist": "Mrs. GREEN APPLE",
-      "damRequestNo": "1314-68",
-      "videoId": "Jy-QS27q7lA",
-      "videoTitle": "Mrs. GREEN APPLE「ケセラセラ」Official Music Video",
-      "channel": "Mrs. GREEN APPLE",
+      "title": "爆裂愛してる",
+      "artist": "M!LK",
+      "damRequestNo": "1405-25",
+      "videoId": "tpFDnOnOdSQ",
+      "videoTitle": "M!LK - 爆裂愛してる (Official Music Video)",
+      "channel": "M!LK",
       "status": "OK"
     },
     {
@@ -435,72 +435,86 @@
     },
     {
       "rank": 44,
-      "title": "クリスマスソング",
-      "artist": "back number",
-      "damRequestNo": "5859-20",
-      "videoId": "7zBeQezaz4U",
-      "videoTitle": "back number - クリスマスソング (full)",
-      "channel": "BackNumberVEVO",
+      "title": "歌うたいのバラッド",
+      "artist": "斉藤和義",
+      "damRequestNo": "3010-13",
+      "videoId": "UMHIDWiFl6E",
+      "videoTitle": "歌うたいのバラッド",
+      "channel": "Kazuyoshi Saito - Topic",
       "status": "OK"
     },
     {
       "rank": 45,
-      "title": "Pretender",
-      "artist": "Official髭男dism",
-      "damRequestNo": "6195-98",
-      "videoId": "TQ8WlA2GXbk",
-      "videoTitle": "Official髭男dism - Pretender［Official Video］",
-      "channel": "Official髭男dism",
+      "title": "アゲハ蝶",
+      "artist": "ポルノグラフィティ",
+      "damRequestNo": "6167-36",
+      "videoId": "swxob0SJyHg",
+      "videoTitle": "アゲハ蝶",
+      "channel": "Porno Graffitti - Topic",
       "status": "OK"
     },
     {
       "rank": 46,
-      "title": "Lemon",
-      "artist": "米津玄師",
-      "damRequestNo": "3246-51",
-      "videoId": "SX_ViT4Ra7k",
-      "videoTitle": "米津玄師  Kenshi Yonezu  - Lemon",
-      "channel": "Kenshi Yonezu  米津玄師",
+      "title": "ケセラセラ",
+      "artist": "Mrs. GREEN APPLE",
+      "damRequestNo": "1314-68",
+      "videoId": "Jy-QS27q7lA",
+      "videoTitle": "Mrs. GREEN APPLE「ケセラセラ」Official Music Video",
+      "channel": "Mrs. GREEN APPLE",
       "status": "OK"
     },
     {
       "rank": 47,
-      "title": "KissHug",
-      "artist": "aiko",
-      "damRequestNo": "2404-75",
-      "videoId": "r8yTsDQCfR0",
-      "videoTitle": "aiko- 『KissHug』music video",
-      "channel": "aikoOfficial",
-      "status": "OK"
-    },
-    {
-      "rank": 48,
-      "title": "シャルル",
-      "artist": "バルーン",
-      "damRequestNo": "7638-86",
-      "videoId": "TA5OFS_xX0c",
-      "videoTitle": "シャルル／flower",
-      "channel": "須田景凪 バルーン",
-      "status": "OK"
-    },
-    {
-      "rank": 49,
-      "title": "イケナイ太陽",
-      "artist": "ORANGE RANGE",
-      "damRequestNo": "7308-24",
-      "videoId": "jx5z94WJblQ",
-      "videoTitle": "ORANGE RANGE – イケナイ太陽 (『花ざかりの君たちへ〜イケメン♂パラダイス〜』Special Music Video)",
-      "channel": "ORANGE RANGE",
-      "status": "OK"
-    },
-    {
-      "rank": 50,
       "title": "I LOVE YOU",
       "artist": "尾崎豊",
       "damRequestNo": "2652-01",
       "videoId": "EsOsc-sajMk",
       "videoTitle": "尾崎 豊 - I LOVE YOU (Official Music Video)",
       "channel": "Yutaka Ozaki Official YouTube Channel",
+      "status": "OK"
+    },
+    {
+      "rank": 48,
+      "title": "メロディー",
+      "artist": "玉置浩二",
+      "damRequestNo": "1805-08",
+      "status": "要確認",
+      "candidates": [
+        {
+          "videoId": "qPiGLHZewaI",
+          "videoTitle": "玉置浩二 メロディー [オーケストラ]",
+          "channel": "DJKING MINAMATA"
+        },
+        {
+          "videoId": "nIACxpcD4r4",
+          "videoTitle": "『メロディー』          玉置浩二",
+          "channel": "Mikio Koide"
+        },
+        {
+          "videoId": "k7on0oKtQmU",
+          "videoTitle": "メロディー  玉置 浩二",
+          "channel": "bon jiji"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "title": "雪の華",
+      "artist": "中島美嘉",
+      "damRequestNo": "6308-33",
+      "videoId": "mF5Qq2YheTg",
+      "videoTitle": "中島美嘉「雪の華」Music Video",
+      "channel": "中島美嘉 Official YouTube Channel",
+      "status": "OK"
+    },
+    {
+      "rank": 50,
+      "title": "IRIS OUT",
+      "artist": "米津玄師",
+      "damRequestNo": "1208-61",
+      "videoId": "LmZD-TU96q4",
+      "videoTitle": "米津玄師  Kenshi Yonezu - IRIS OUT",
+      "channel": "Kenshi Yonezu  米津玄師",
       "status": "OK"
     }
   ]
